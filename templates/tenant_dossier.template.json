@@ -1,0 +1,65 @@
+{
+  "schema_version": "7.1.0",
+  "company_profile": {
+    "brand": "CELYNORA",
+    "name_en": "Guangzhou Huadu Celynora Bags & Handbags Factory",
+    "domain": "shilingbagfactory.com",
+    "base_url": "https://shilingbagfactory.com",
+    "official_inquiry_email": "sales@shilingbagfactory.com",
+    "fob_port": "Guangzhou Nansha Port",
+    "location": "Huadu, Guangzhou, Guangdong, China",
+    "monthly_capacity_units": 120000
+  },
+  "commercial_terms": {
+    "trial_moq": "50 pcs per style",
+    "bulk_moq": "100 pcs per SKU",
+    "sample_lead_time": "5 working days",
+    "bulk_lead_time": "15 working days",
+    "payment_terms": "30% T/T deposit, 70% T/T balance against B/L copy",
+    "qc_standard": "ISO 2859-1 AQL 2.5 Lot Inspection",
+    "incoterms": [
+      "FOB Guangzhou Nansha Port",
+      "CIF",
+      "DDP"
+    ]
+  },
+  "verified_certifications": [
+    {
+      "name": "EU REACH Annex XVII Material Alignment",
+      "scope": "SVHC-free dye & trim sourcing upon buyer lab request",
+      "valid_until": "2028-12-31"
+    },
+    {
+      "name": "California Proposition 65 Material Alignment",
+      "scope": "Lead & phthalate-restricted components available",
+      "valid_until": "2028-12-31"
+    },
+    {
+      "name": "ISO 2859-1 AQL 2.5 Lot Inspection",
+      "scope": "Pre-shipment AQL 2.5 lot quality inspection",
+      "valid_until": "2028-12-31"
+    }
+  ],
+  "forbidden_unverified_claims": [
+    "SA8000",
+    "WRAP Certified",
+    "Sedex SMETA",
+    "GOTS Certified",
+    "FSC Certified",
+    "OEKO-TEX Standard 100",
+    "GRS Certified"
+  ],
+  "verified_exhibitions": [],
+  "authorized_export_desk": {
+    "enabled": true,
+    "isolation_mode": "desk_only",
+    "label": "Authorized Export & Customs Desk (Shipper on B/L)",
+    "shipper_entities": [
+      "Guangzhou Huadu Celynora Bags & Handbags Factory"
+    ],
+    "corridors": [
+      "Guangzhou Nansha Port"
+    ],
+    "note": "Official export inquiries route solely to sales@shilingbagfactory.com."
+  }
+}

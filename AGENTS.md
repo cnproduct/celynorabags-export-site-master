@@ -1,9 +1,8 @@
-# AGENTS.md — Cross-Agent Instructions (Codex CLI / Claude Code / Antigravity)
+# Agent Operating Instructions — celynorabags-export-site-master (V7.1.0)
 
-- **Workspace Portability**: Resolve paths relative to `Path(__file__).resolve().parent.parent`. Never hardcode absolute personal paths or private credentials.
-- **Fact Integrity & Anti-Hallucination Lock**: Ground all factory claims in verified facts for Guangzhou Huadu Celynora Bags & Handbags Factory (CELYNORA). Zero supplier name or foreign email leakage.
-- **English & Authentic Photo Standard**: All customer-facing HTML/JSON/TXT and all product JPEG images must contain zero CJK characters (verified via Swift Vision OCR and `audit_site.py`).
-- **SEO & ChatGPT Search Parity**: Always allow `OAI-SearchBot` and `ChatGPT-User` in `robots.txt`. Maintain 100% unique `<title>`, `<meta description>`, `<meta keywords>`, and Clean URLs without `.html`.
-- **EU MA-DPP Compliance**: Maintain ISO/IEC 15459 Node 100015 digital product passports.
-- **Zero Template Leakage**: Form isolation strictly enforced; only use `sales@womenshandbagoem.com` as configured in `celynora_site_config.json`.
-- **Verification**: Always run `python3 tests/verify_celynora_skill.py` before committing.
+Compatible with **Antigravity**, **Codex CLI**, and **Claude Code**.
+
+1. **Single-Source Inquiry Lock**: All forms and API handlers MUST route strictly to `sales@shilingbagfactory.com` from `site/data/config.json`. Never hardcode foreign emails or legacy `formsubmit.co` relays.
+2. **Canonical Host Lock**: Preserve `https://shilingbagfactory.com` across `canonical`, `sitemap.xml`, `robots.txt`, `/.well-known/ucp`, `/api/ucp/mcp/index.json`, and Nginx.
+3. **Pre-Deploy Gates**: Run `preflight-gate`, `governance-gate` (40/40), `symbolic-validate --strict`, `customs-desk --validate-only`, `gsc-index-gate --strict`, and `ui-gate --strict` before any production push.
+4. **Zero-Leak Discipline**: Never commit SSH passwords, API tokens, or absolute host paths. Always keep the GitHub repository **Private**.

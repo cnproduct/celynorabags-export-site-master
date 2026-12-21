@@ -1,0 +1,29 @@
+{
+  "brand": "CELYNORA",
+  "name_en": "Guangzhou Huadu Celynora Bags & Handbags Factory",
+  "domain": "shilingbagfactory.com",
+  "email": "sales@shilingbagfactory.com",
+  "port": "Guangzhou Nansha Port",
+  "city": "Huadu, Guangzhou",
+  "hs_code": "4202.22.19",
+  "industry": "B_bags",
+  "slogan": "BSCI & REACH compliant Shiling handbag factory producing 320+ vegan pebble leather totes, bucket and shoulder styles with MOQ 100 pcs and 15-day FOB Guangzhou.",
+  "phone": "",
+  "base_url": "https://shilingbagfactory.com",
+  "official_inquiry_email": "sales@shilingbagfactory.com",
+  "allowed_email_domains": [
+    "shilingbagfactory.com"
+  ],
+  "authorized_export_desk": {
+    "enabled": true,
+    "isolation_mode": "desk_only",
+    "label": "Authorized Export & Customs Desk (Shipper on B/L)",
+    "shipper_entities": [
+      "Guangzhou Huadu Celynora Bags & Handbags Factory"
+    ],
+    "corridors": [
+      "Guangzhou Nansha Port"
+    ],
+    "note": "Official export inquiries route solely to sales@shilingbagfactory.com."
+  }
+}

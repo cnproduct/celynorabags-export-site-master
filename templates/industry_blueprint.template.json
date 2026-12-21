@@ -1,0 +1,33 @@
+{
+  "schema_version": "7.1.0",
+  "mode_id": "bags_luggage_oem",
+  "industry_label": "Bags, Totes, Backpacks & Travel Luggage OEM/ODM",
+  "catalog_tracks": [
+    {
+      "id": "oem_private_label",
+      "label": "Custom Logo OEM / Private Label"
+    },
+    {
+      "id": "odm_silhouette",
+      "label": "ODM Structural Silhouette & Trim Development"
+    },
+    {
+      "id": "export_compliance",
+      "label": "EU REACH / US Prop 65 Test-Ready Sourcing"
+    }
+  ],
+  "forbidden_foreign_industry_phrases": [
+    "orthotic insole",
+    "arch support insole",
+    "heated lunch box",
+    "bento box manufacturer",
+    "plush toy factory",
+    "rc toy car",
+    "silicone baby spoon",
+    "solar inverter",
+    "limestone tile",
+    "stone crusher",
+    "shoe charm factory",
+    "yoga leggings oem"
+  ]
+}
